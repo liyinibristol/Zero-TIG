@@ -1,0 +1,9 @@
+lpips==0.1.4
+matplotlib==3.10.5
+numpy==2.3.2
+Pillow==11.3.0
+scipy==1.16.1
+skimage==0.0
+torch==2.5.1
+torchvision==0.20.1
+cv2==4.10.0
