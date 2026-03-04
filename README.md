@@ -75,13 +75,11 @@ python train.py --lowlight_images_path <path_to_folder> --model_pretrain <path_t
 ## Citation
 
 ```bibtex
-@misc{li2025zerotigtemporalconsistencyawarezeroshot,
+@inproceedings{li2025zerotigtemporal,
       title={Zero-TIG: Temporal Consistency-Aware Zero-Shot Illumination-Guided Low-light Video Enhancement}, 
       author={Yini Li and Nantheera Anantrasirichai},
+      booktitle={The 33rd European Signal Processing Conference (EUSIPCO 2025)},
       year={2025},
-      eprint={2503.11175},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2503.11175}, 
+      note={Accepted for publication}
 }
 ```
