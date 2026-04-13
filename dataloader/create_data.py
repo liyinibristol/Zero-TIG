@@ -10,6 +10,8 @@ def CreateDataset(args, task):
         dataset = DidDataloader()
     elif 'SDSD' == args.dataset:
         dataset = SDSDDataloader()
+    elif 'Esprit' == args.dataset:
+        dataset = EspritDataloader()
     else:
         dataset = DefaultDataset()
 
